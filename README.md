@@ -38,3 +38,11 @@ rustflags = ["-C", "link-arg=-Wl,-z,max-page-size=16384"]
 rustflags = ["-C", "link-arg=-Wl,-z,max-page-size=16384"]
 ```
 File: rust_builder/cargokit/build_tool/lib/src/android_environment.dart
+
+Use this command to generate the bridge code:
+
+`flutter_rust_bridge_codegen generate`
+or
+
+Use this command to watch for changes and auto generate the bridge code:
+`flutter_rust_bridge_codegen generate --watch`
