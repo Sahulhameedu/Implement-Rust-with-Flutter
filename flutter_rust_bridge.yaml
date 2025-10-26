@@ -1,0 +1,7 @@
+rust_input: crate::api
+rust_root: rust/
+dart_output: lib/src/rust
+rust:
+  cargo_args:
+    - "--config"
+    - "target.'cfg(all())'.rustflags=['-C', 'link-arg=-Wl,-z,max-page-size=16384']"
